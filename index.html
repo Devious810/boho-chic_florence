@@ -1,65 +1,347 @@
-<!DOCTYPE html>
-<html lang="it">
+<!doctype html>
+<html lang="it" id="inizio">
 <head>
-  <meta charset="UTF-8">
-  <title>Appartamento Boho‑Chic • Firenze</title>
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
-  <style>
-    :root{
-      --latte:#F4EFE9;
-      --sabbia:#E8D9C7;
-      --caramello:#C9AD90;
-      --moka:#594F43;
-    }
-    *{margin:0;padding:0;box-sizing:border-box;font-family:'Montserrat',sans-serif;scroll-behavior:smooth;}
-    body{background:var(--latte);color:var(--moka);line-height:1.6;-webkit-font-smoothing:antialiased;}
-
-    /* HERO con immagine */
-    header{min-height:70vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:2rem;color:#fff;background:url('https://q-xx.bstatic.com/xdata/images/hotel/max1000/527479281.jpg?k=1d304ec4844b7dca3d729d91d6cc638293dd3a7996505305a80ab68512d3422e&o=') center/cover no-repeat;position:relative;}
-    header::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.35);} /* overlay */
-    header>*{position:relative;z-index:1;}
-    h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.5rem);}
-    .btn{display:inline-block;padding:14px 38px;background:var(--caramello);color:var(--latte);border-radius:40px;font-weight:600;font-size:1.05rem;text-decoration:none;transition:background .3s;}
-    .btn:hover{background:#b18c74;}
-
-    /* Sezioni */
-    section{padding:4rem 6vw;max-width:900px;margin-inline:auto;}
-    .section-title{font-family:'Playfair Display',serif;font-size:2rem;margin-bottom:1.2rem;text-align:center;color:var(--moka);}  
-    p{max-width:70ch;margin-bottom:1.5rem;}
-
-    /* CTA Booking */
-    .cta{display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;margin-top:1.5rem;}
-    .cta a{flex:1 1 200px;background:var(--caramello);color:var(--latte);padding:1rem 2rem;border-radius:30px;text-decoration:none;font-weight:600;transition:opacity .3s;text-align:center;}
-    .cta a:hover{opacity:.85;}
-
-    footer{background:var(--moka);color:var(--latte);text-align:center;padding:2rem 6vw;font-size:.9rem;}
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf8f2">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="x-dns-prefetch-control" content="off">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-GBUkEUfgzgMfCPJbUIqC82+VZg8scwqoySVxSKMpmwQ='; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>Boho Chic Firenze | Appartamento per quattro a San Jacopino</title>
+  <meta name="description" content="Scopri Boho Chic a Firenze. Un appartamento di 55 m² a San Jacopino con due camere, cucina e balcone per quattro ospiti. Guarda le foto e verifica le disponibilità.">
+  <link rel="canonical" href="https://devious810.github.io/boho-chic_florence/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA1OCIgY2xhc3M9InN1biIgYXJpYS1oaWRkZW49InRydWUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2FkNGYzMiIgc3Ryb2tlLXdpZHRoPSIyLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI+PHBhdGggZD0iTTE2LjIwIDMxLjUwTDkuMjggMzAuNDBNMTYuNzggMjkuMDZMNS4zNyAyNS4zNU0xNy43NCAyNi43NEwxMS41MSAyMy41Nk0xOS4wNiAyNC42MEw5LjM1IDE3LjU0TTIwLjY5IDIyLjY5TDE1Ljc0IDE3Ljc0TTIyLjYwIDIxLjA2TDE1LjU0IDExLjM1TTI0Ljc0IDE5Ljc0TDIxLjU2IDEzLjUxTTI3LjA2IDE4Ljc4TDIzLjM1IDcuMzdNMjkuNTAgMTguMjBMMjguNDAgMTEuMjhNMzIuMDAgMTguMDBMMzIuMDAgNi4wME0zNC41MCAxOC4yMEwzNS42MCAxMS4yOE0zNi45NCAxOC43OEw0MC42NSA3LjM3TTM5LjI2IDE5Ljc0TDQyLjQ0IDEzLjUxTTQxLjQwIDIxLjA2TDQ4LjQ2IDExLjM1TTQzLjMxIDIyLjY5TDQ4LjI2IDE3Ljc0TTQ0Ljk0IDI0LjYwTDU0LjY1IDE3LjU0TTQ2LjI2IDI2Ljc0TDUyLjQ5IDIzLjU2TTQ3LjIyIDI5LjA2TDU4LjYzIDI1LjM1TTQ3LjgwIDMxLjUwTDU0LjcyIDMwLjQwTTIwIDM0YTEyIDEyIDAgMCAxIDI0IDBNMyAzNWg1OE04IDQwaDQ4TTE1IDQ1aDM0TTI0IDUwaDE2Ii8+PC9zdmc+">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:url" content="https://devious810.github.io/boho-chic_florence/">
+  <meta property="og:title" content="Boho Chic Firenze · San Jacopino">
+  <meta property="og:description" content="Due camere, un balcone e una casa tutta per te a Firenze. Esplora la galleria e organizza il tuo soggiorno.">
+  <meta property="og:image" content="https://devious810.github.io/boho-chic_florence/stanzadaletto3.webp">
+  <meta property="og:image:alt" content="La camera matrimoniale con la parete color terracotta">
+  <link rel="stylesheet" href="stile.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Apartment", "name": "Boho Chic Firenze", "url": "https://devious810.github.io/boho-chic_florence/", "identifier": "IT048017C256NNOWOD", "image": "https://devious810.github.io/boho-chic_florence/stanzadaletto3.webp", "numberOfBedrooms": 2, "numberOfBathroomsTotal": 1, "occupancy": {"@type": "QuantitativeValue", "maxValue": 4}, "floorSize": {"@type": "QuantitativeValue", "value": 55, "unitCode": "MTK"}, "address": {"@type": "PostalAddress", "addressLocality": "Firenze", "addressRegion": "Toscana", "addressCountry": "IT"}, "amenityFeature": [{"@type": "LocationFeatureSpecification", "name": "Wi-Fi", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Aria condizionata", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Balcone", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Cucina", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Ascensore", "value": true}]}</script>
 </head>
 <body>
-  <!-- HERO -->
-  <header>
-    <h1>Appartamento Boho‑Chic</h1>
-    <a class="btn" href="galleria/">Apri Galleria</a>
-  </header>
-
-  <section id="about">
-    <h2 class="section-title">L'appartamento</h2>
-    <p>Elegante appartamento boho‑chic di 55&nbsp;m² con <strong>2 camere da letto</strong>, soggiorno luminoso con balcone, cucina full‑optional e bagno moderno. Ospita comodamente fino a 4 persone ed è dotato di Wi‑Fi ultraveloce e aria condizionata in tutti gli ambienti.</p>
-  </section>
-
-  <section id="prenota">
-    <h2 class="section-title">Prenota ora</h2>
-    <p>Controlla subito disponibilità e prezzi sui nostri portali partner:</p>
-    <div class="cta">
-      <a href="https://www.airbnb.it/rooms/1062899880245529907" target="_blank" rel="noopener">Airbnb</a>
-      <a href="https://www.booking.com/hotel/it/appartamento-boho-chic.it.html" target="_blank" rel="noopener">Booking.com</a>
+  <svg class="sprites" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="0" height="0"><defs><symbol id="i-pin" viewBox="0 0 24 24"><path d="M19.7 10c0 5-7.7 12-7.7 12S4.3 15 4.3 10a7.7 7.7 0 1 1 15.4 0M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24"><path d="M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2ZM7 3v4m10-4v4M3 10h18m-14 4h.3m4.5 0h.3m4.4 0h.3M7 17.5h.3m4.5 0h.3"/></symbol><symbol id="i-grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM14 14h7v7h-7zM3 14h7v7H3z"/></symbol><symbol id="i-guests" viewBox="0 0 24 24"><path d="M15.2 21v-2.4a4.8 4.8 0 0 0-4.8-4.8H6.7a4.8 4.8 0 0 0-4.8 4.8V21m10.5-14.2a3.85 3.85 0 1 1-7.7 0 3.85 3.85 0 0 1 7.7 0Zm4.2-3.6a3.85 3.85 0 0 1 0 7.35m1.5 3.55c2.6.4 4 2.4 4 4.7V21"/></symbol><symbol id="i-bed" viewBox="0 0 24 24"><path d="M2 19v-5q0-2 2-2h16q2 0 2 2v5M2 17h20M4 12V6q0-2 2-2h12q2 0 2 2v6 M6 12V9q0-1 1-1h4q1 0 1 1v3m0-3q0-1 1-1h4q1 0 1 1v3"/></symbol><symbol id="i-bath" viewBox="0 0 24 24"><path d="M1 12h22m-21 0 1.4 5q.7 2.2 3.2 2.2h10.8q2.5 0 3.2-2.2l1.4-5M6.5 19.2 5.7 21m11.8-1.8.8 1.8M4 12V5q0-2.5 2-2.5 1.2 0 2.4 1.6m-1 2.6 3.7-3.1m.5 3.5.6.65m-3 1.2.6.7"/></symbol><symbol id="i-size" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6M3 3l6.5 6.5M21 21l-6.5-6.5m0-5L21 3M9.5 14.5 3 21"/></symbol><symbol id="i-wifi" viewBox="0 0 24 24"><path d="M1.8 8.5a15.4 15.4 0 0 1 20.4 0M5 12a10.5 10.5 0 0 1 14 0m-10.6 3.6a5.4 5.4 0 0 1 7.2 0m-2.9 3.5a.7.7 0 1 1-1.4 0 .7.7 0 1 1 1.4 0"/></symbol><symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 1.5v21M3 6.8l18 10.4m-18 0L21 6.8M9 3l3 3 3-3M9 21l3-3 3 3M3 10.2l4-1.1L6 5M18 5l-1 4.1 4 1.1M3 13.8l4 1.1L6 19m12 0-1-4.1 4-1.1"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M7.8 3.3c-.3-.8-.9-1.2-1.8-1l-2.7.8C2.5 3.4 2 4.2 2.1 5c1 9.4 7.8 16 17 17 .9.1 1.6-.4 1.8-1.3l.8-2.7q.3-1.2-1-1.8l-4.1-1.9q-.9-.4-1.5.3L13.3 17q-3.9-2-6.4-6.3L9.3 9q.8-.6.3-1.6Z"/></symbol><symbol id="i-copy" viewBox="0 0 24 24"><path d="M10 8h9q2 0 2 2v9q0 2-2 2h-9q-2 0-2-2v-9q0-2 2-2Zm5-4q0-1.5-2-1.5H5q-2 0-2 2V13q0 2 1.5 2"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="M5.5 5.5l13 13m0-13-13 13"/></symbol><symbol id="i-left" viewBox="0 0 24 24"><path d="M14.75 5.5 8.25 12l6.5 6.5"/></symbol><symbol id="i-right" viewBox="0 0 24 24"><path d="M9.25 5.5 15.75 12l-6.5 6.5"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M2.5 6.5h19m-19 5.5h19m-19 5.5h19"/></symbol><symbol id="i-map" viewBox="0 0 24 24"><path d="m2 5 7-2 6 2 7-2v16l-7 2-6-2-7 2zM9 3v16m6-14v16"/></symbol><symbol id="i-coffee" viewBox="0 0 24 24"><path d="M2 8h15v3q0 7-7 7H9q-7 0-7-7zM17 9h2q3 0 3 2.7t-3 2.7h-2.5M2 21h16M6 4V2m4 2V2m4 2V2"/></symbol><symbol id="i-shower" viewBox="0 0 24 24"><path d="M4 21V6a3.5 3.5 0 0 1 7 0M6 11a5 5 0 0 1 10 0M5 11h12M9 14v1m4-1v1m-2 3v1m-4-1v1m8-1v1"/></symbol><symbol id="i-key" viewBox="0 0 24 24"><path d="M14.5 14.5a6.3 6.3 0 1 0-5-5L2 17v5h5v-3h3v-2z M17.5 7.3a1 1 0 1 1-2 0 1 1 0 0 1 2 0"/></symbol><symbol id="i-globe" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM2 12h20m-10-10c6 5 6 15 0 20-6-5-6-15 0-20Z"/></symbol><symbol id="i-cookie" viewBox="0 0 24 24"><path d="M21.5 12.2a9.5 9.5 0 1 1-9.7-9.7q0 5.3 4.8 5.3 0 4.4 4.9 4.4ZM7.9 8.6l.1.1m-.5 6 .1.1m4.3-2.7.1.1m2.8 4.1.1.1m5.4-13.2.1.1M17 5l.1.1"/></symbol><symbol id="i-zoom" viewBox="0 0 24 24"><path d="M2.8 9V3h6m6.4 0h6v6M2.8 15v6h6m6.4 0h6v-6"/></symbol><symbol id="i-share" viewBox="0 0 24 24"><path d="M12 15V2m-5 5 5-5 5 5M7 10H4v11h16V10h-3"/></symbol><symbol id="i-mark" viewBox="0 0 24 24"><path d="M4 13l5 5L20 6"/></symbol><symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></symbol></defs></svg>
+  <a class="skip" href="#main"><span data-en="Skip to content">Vai al contenuto</span></a>
+  <header id="topbar">
+    <div class="wrap head">
+      <a class="brand" href="#inizio" aria-label="Boho Chic Firenze"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 58" class="sun" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round"><path d="M16.20 31.50L9.28 30.40M16.78 29.06L5.37 25.35M17.74 26.74L11.51 23.56M19.06 24.60L9.35 17.54M20.69 22.69L15.74 17.74M22.60 21.06L15.54 11.35M24.74 19.74L21.56 13.51M27.06 18.78L23.35 7.37M29.50 18.20L28.40 11.28M32.00 18.00L32.00 6.00M34.50 18.20L35.60 11.28M36.94 18.78L40.65 7.37M39.26 19.74L42.44 13.51M41.40 21.06L48.46 11.35M43.31 22.69L48.26 17.74M44.94 24.60L54.65 17.54M46.26 26.74L52.49 23.56M47.22 29.06L58.63 25.35M47.80 31.50L54.72 30.40M20 34a12 12 0 0 1 24 0M3 35h58M8 40h48M15 45h34M24 50h16"/></svg><span class="brand-name">Boho Chic <small>FIRENZE</small></span></a>
+      <nav id="nav" aria-label="Menu principale" data-label="Main navigation">
+        <a href="#casa"><span data-en="The apartment">La casa</span></a>
+        <a href="#galleria"><span data-en="Gallery">Galleria</span></a>
+        <a href="#quartiere"><span data-en="Neighbourhood">Il quartiere</span></a>
+        <a href="#contatti"><span data-en="Contact">Contatti</span></a>
+      </nav>
+      <div class="actions">
+        <div class="lang js-only" role="group" aria-label="Lingua" data-label="Language">
+          <button type="button" lang="it" aria-label="Italiano" data-lang="it" aria-pressed="true">IT</button><i></i><button type="button" lang="en" aria-label="English" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn small solid" href="#prenota"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-calendar"></use></svg><span data-en="Book">Prenota</span></a>
+        <button type="button" id="hamburger" class="js-only" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-menu"></use></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg></button>
+      </div>
     </div>
-  </section>
-
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hometitle">
+      <div class="intro">
+        <p class="eyebrow location"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pin"></use></svg> <span>San Jacopino <b>·</b> <span data-en="Florence">Firenze</span></span></p>
+        <h1 id="hometitle"><span data-en="Your home">La tua casa</span><br><span data-en="in">a</span> <em><span data-en="Florence.">Firenze.</span></em></h1>
+        <p class="lead"><span data-en="Two bedrooms, a balcony and morning light across the kitchen table. A place of your own, just minutes from Santa Maria Novella.">Due camere, un balcone e la luce del mattino sul tavolo della cucina. Un appartamento tutto per te, a pochi minuti da Santa Maria Novella.</span></p>
+        <div class="hero-actions">
+          <a class="btn clay" href="#prenota"><span data-en="Check availability">Verifica disponibilità</span></a>
+          <a class="link gallery-link" href="#galleria"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-grid"></use></svg><span data-en="View photos">Vedi le foto</span></a>
+        </div>
+      </div>
+      <div class="city-art"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="skyline" viewBox="0 0 760 194" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+ <defs>
+  <g id="cip"><path fill="var(--paper)" d="M0 0C-9-2-5-38-1-58Q0-65 1-58C8-27 7-1 0 0Z"/><path d="M0 9v-53m0 36-4-10m4 8 4-13m-4 3-3-7m3-3 2-7m-2 9-2-7"/></g>
+  <g id="win"><path d="M0 0v-7a2 2 0 1 1 4 0v7zM2-8v8m-3 1h6"/></g>
+  <g id="case" fill="var(--paper)">
+   <path d="M0 3h47v44H0zM-3 4 11-2h27l12 6zM0 7h47M8-2v-8h5v7m-6-7h7"/>
+   <use href="#win" x="6" y="21"/><use href="#win" x="16" y="21"/><use href="#win" x="27" y="21"/><use href="#win" x="37" y="21"/>
+   <path d="M6 38v-9h4v9m6 0v-9h4v9m7 0v-9h4v9m6 0v-9h4v9M2 25h43"/>
+  </g>
+  <g id="tower"><path fill="var(--paper)" d="M0 0h19v64H0zM0 64h19m-19-2h19M0 40h19m-19-2h19M0 17h19M0 19h19M3 0v63M16 0v63"/>
+   <path d="M5 15V6l2-3 2 3v9h-4Zm5 0V6l2-3 2 3v9h-4Zm-5 20V26l2-3 2 3v9h-4Zm5 0V26l2-3 2 3v9h-4Zm-4 23V48l3.5-4 3.5 4v10zM9.5 45v13"/>
+  </g>
+  <g id="dome">
+    <path d="M0 17V0M-3 3h6"/><circle cy="8" r="2.4" fill="var(--paper)"/>
+    <path fill="var(--paper)" d="M-9 30v-3h2v-9l-2-1 4-2 5-5 5 5 4 2-2 1v9h2v3ZM-8 17H8M-5 20v5m3-5v5m4-5v5m3-5v5m-13 2H8"/>
+    <path fill="var(--paper)" d="M-7 30Q-45 47-53 93l4 4v26h98V97l4-4Q46 48 7 30Z"/>
+    <path d="M-53 93h106m-103 4h100m-99 4h98m-98 17h98m-98 3h98M-6 31c-17 11-31 31-35 62M-4 31q-25 23-33 62M-1 31q-12 26-11 62M1 31q12 26 11 62M4 31q25 23 33 62M6 31q31 20 35 62M-6 31q-36 20-44 62M6 31q36 20 44 62M-40 97v24M-16 97v24m29-24v24m26-24v24M-37 100v18m18-18v18m6-18v18m23-18v18m6-18v18m20-18v18"/>
+    <g fill="var(--paper)"><circle cy="109.6" r="6.3"/><circle cy="109.6" r="4.3"/><ellipse cx="-28" cy="109.6" rx="4.8" ry="6"/><ellipse cx="26" cy="109.6" rx="4.8" ry="6"/><ellipse cx="-44" cy="109.6" rx="2.5" ry="5.6"/><ellipse cx="44" cy="109.6" rx="2.5" ry="5.6"/></g>
+    <path stroke-width=".58" d="M-43 85h-5m6-5h-4m6-6h-4m13 13h8m-9-5h6m-2-5h3m8-16h3m-8 5h4m-3 23h3m12-7h9m-4-6h7M0 71h5m21 16h6m-8-4h5m-4-6h4m15 12h5m-6-6h4m-6-7h4"/>
+    <path fill="var(--paper)" d="M-58 126v-6q1-8 10-13 10 5 10 13v6h6v-5l10-4 8 4v10h24v-10q10-9 20 0v9h7v-8l9-10 10 10v12h4v30H-62v-38z"/>
+    <path d="M-59 127h20m-18 3h16m-7-21v-6m-4 17q0-9 4-12m-12 12h20m10 3h15m24 0h21m5 1h21m-105 8v17m13-16v19m11-28v22m3-22v22m6-22v23m52-22v23m8-23v24"/>
+  </g>
+ </defs>
+ <g stroke-width="1" opacity=".54">
+  <path d="M0 96q45-28 91-14c36 10 54 7 86 19s53-9 86-5 30 18 71 10 58-13 93-6 52 3 81 0 39-16 65-10 43-22 81-19q40 2 106-19M0 104Q65 78 145 97t147 19m137-6q66 5 132-12t132-18l70-19M7 140q65-12 100-21 50-16 114 4t157 2q126-2 195-12t186-26"/>
+  <path d="M84 79v-7l10-3 9 4v8m-13-3v-4h2v4m4 0v-4h2v4m-23-1v-5q1-2 2 0v5m-8 1V67q2-6 3 0v11m43 6v-9l6-3 7 4v9m493-8V64l9-5 8 5v9m-7-12v7m-5-3v4m20 1V58q1-5 3 0v13m3-1V54q2-4 3 0v16m13-1V57h16v10m-9-9v7m4-7v7"/>
+ </g>
+ <path d="M239 54q6-1 10 5 1-7 9-9m-12-10q4 0 6 3 2-4 7-4m218-2q7-2 10 4 3-7 11-7m-58 24q5-2 10 2 2-5 8-7"/>
+ <g stroke-width="1.12">
+  <use href="#case" transform="translate(48 128) scale(.8)"/><use href="#case" transform="translate(82 129) scale(1.2)"/><use href="#case" x="125" y="120"/>
+  <use href="#case" transform="translate(180 121) scale(.7)"/><use href="#case" x="205" y="128"/><use href="#case" x="245" y="134"/>
+  <use href="#case" x="435" y="124"/><use href="#case" x="472" y="116"/><use href="#case" x="506" y="135"/><use href="#case" x="546" y="124"/>
+  <use href="#case" x="585" y="119"/><use href="#case" x="632" y="130"/><use href="#case" x="682" y="104"/><use href="#case" x="719" y="110"/>
+  <use href="#dome" transform="translate(380 5) scale(.99)"/>
+  <path fill="var(--paper)" d="M272 171V120l13-16 9 10 6-7 61 19 6 14h25v33zM280 122l49 3m-34-11 34 8m-57 9 52 2m-42-10v26m9-26v30m8-28v30"/>
+  <use href="#tower" transform="translate(290 71) scale(1.2 1.4)"/>
+  <path fill="var(--paper)" d="M290 72l-3-6h28l-2.5 6ZM288 63h26v3h-26zM291 62v-4l2 4m5 0v-4l2 4m4 0v-4l2 4m4 0v-4l2 4"/>
+  <path fill="var(--paper)" d="M142 166v-45h6v-7h4v4h4v-4h4v4h4v-4h4V83l-3-7h2v-9h3l5-12 5 12h3v9h2l-3 7v43h11v40z"/>
+  <path d="M175 55v-9m-3 4h6m-10 17h15m-17 9h18m-16 6h14m-12 31V85m9 39V85m-6-10v-4a2 2 0 0 1 4 0v4m-34 51h46m-46 4h42m-35-9v4m6-4v4m6-4v4m7-4v4"/>
+  <circle cx="175" cy="101" r="3.1"/><use href="#win" x="150" y="145"/><use href="#win" x="159" y="145"/><use href="#win" x="168" y="145"/>
+  <path fill="var(--paper)" d="M528 155v-44l6-6h3q2-16 15-18V77l3-6 3 6v10q15 4 16 19l10 4v48zM540 106h31m-33 3h35m-28-4q0-12 9-18 7 4 10 18m-10-19v19m-3-25h8m-5-8v-6m-7 46v13m13-13v13"/>
+  <use href="#cip" transform="translate(78 147) scale(.75 .8)"/><use href="#cip" transform="translate(95 145) scale(1.1 1.15)"/><use href="#cip" transform="translate(111 155) scale(1.2 .9)"/>
+  <use href="#cip" transform="translate(242 154) scale(.8 .93)"/><use href="#cip" transform="translate(256 155) scale(.8 .66)"/>
+  <use href="#cip" transform="translate(603 135) scale(.66 .86)"/><use href="#cip" transform="translate(616 137) scale(.81 .95)"/>
+  <use href="#case" x="0" y="144"/><use href="#case" x="35" y="157"/><use href="#case" x="60" y="144"/><use href="#case" x="100" y="158"/>
+  <use href="#case" x="132" y="153"/><use href="#case" x="173" y="147"/><use href="#case" x="217" y="159"/><use href="#case" x="259" y="145"/>
+  <use href="#case" x="297" y="155"/><use href="#case" x="327" y="146"/><use href="#case" x="369" y="150"/><use href="#case" x="405" y="146"/>
+  <use href="#case" x="444" y="161"/><use href="#case" x="486" y="152"/><use href="#case" x="523" y="146"/><use href="#case" x="561" y="154"/>
+  <use href="#case" x="602" y="136"/><use href="#case" x="645" y="147"/><use href="#case" x="675" y="153"/><use href="#case" x="712" y="139"/>
+  <use href="#cip" transform="translate(16 173) scale(1.7 2.4)"/><use href="#cip" transform="translate(40 184) scale(1.6 1.95)"/>
+  <use href="#cip" transform="translate(731 177) scale(1.7 2.45)"/><use href="#cip" transform="translate(710 181) scale(1.4 1.9)"/>
+  <path fill="var(--paper)" d="M-1 171q23-5 62 1t99 1q48-8 124 1t148-4q46-7 80 0t105 3 72-5 72-7v38H-1z"/>
+  <path d="M-1 174q59 13 170 2t211 5 120 2M0 179q56 9 135 3m245 5q63 0 112-7t99-2q99 1 167-12m-155 19 80-7m-564 9 150-3"/>
+ </g>
+</svg>
+</div>
+      <div class="stage" role="group" aria-label="Scorci della casa" data-label="Around the apartment">
+        <div class="cover">
+          <button class="hero-photo" aria-label="Ingrandisci la foto" data-label="Enlarge photo" type="button"><img id="lead-image" fetchpriority="high" src="stanzadaletto3.webp" width="1920" height="1280" alt="Camera matrimoniale con parete color terracotta e lampade intrecciate" data-alt="Double bedroom with a terracotta wall and woven pendant lamps"></button>
+          <div class="photo-controls js-only">
+            <div class="caption" aria-live="polite" aria-atomic="true"><span id="slide-name"><span data-en="Double bedroom">Camera matrimoniale</span></span><div class="steps"><span id="now">01</span><span class="meter"><i></i></span><span>05</span></div></div>
+            <div class="pager"><button type="button" aria-label="Foto precedente" data-label="Previous photo" id="back"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-left"></use></svg></button><button type="button" aria-label="Foto successiva" data-label="Next photo" id="next"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-right"></use></svg></button></div>
+          </div>
+        </div>
+        <div class="stamp"><svg class="rays" viewBox="0 0 140 140" aria-hidden="true" fill="none" stroke="currentColor"><circle cx="70" cy="70" r="23"/><path d="M70.0 40.0L70.0 2.0M73.9 40.3L77.3 14.5M77.8 41.0L87.6 4.3M81.5 42.3L91.4 18.3M85.0 44.0L104.0 11.1M88.3 46.2L104.1 25.6M91.2 48.8L118.1 21.9M93.8 51.7L114.4 35.9M96.0 55.0L128.9 36.0M97.7 58.5L121.7 48.6M99.0 62.2L135.7 52.4M99.7 66.1L125.5 62.7M100.0 70.0L138.0 70.0M99.7 73.9L125.5 77.3M99.0 77.8L135.7 87.6M97.7 81.5L121.7 91.4M96.0 85.0L128.9 104.0M93.8 88.3L114.4 104.1M91.2 91.2L118.1 118.1M88.3 93.8L104.1 114.4M85.0 96.0L104.0 128.9M81.5 97.7L91.4 121.7M77.8 99.0L87.6 135.7M73.9 99.7L77.3 125.5M70.0 100.0L70.0 138.0M66.1 99.7L62.7 125.5M62.2 99.0L52.4 135.7M58.5 97.7L48.6 121.7M55.0 96.0L36.0 128.9M51.7 93.8L35.9 114.4M48.8 91.2L21.9 118.1M46.2 88.3L25.6 104.1M44.0 85.0L11.1 104.0M42.3 81.5L18.3 91.4M41.0 77.8L4.3 87.6M40.3 73.9L14.5 77.3M40.0 70.0L2.0 70.0M40.3 66.1L14.5 62.7M41.0 62.2L4.3 52.4M42.3 58.5L18.3 48.6M44.0 55.0L11.1 36.0M46.2 51.7L25.6 35.9M48.8 48.8L21.9 21.9M51.7 46.2L35.9 25.6M55.0 44.0L36.0 11.1M58.5 42.3L48.6 18.3M62.2 41.0L52.4 4.3M66.1 40.3L62.7 14.5"/></svg></div>
+      </div>
+    </section>
+    <div class="facts">
+      <ul class="wrap">
+        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-guests"></use></svg><span data-en="4 guests">4 ospiti</span></li>
+        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-bed"></use></svg><span data-en="2 bedrooms">2 camere</span></li>
+        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-bath"></use></svg><span data-en="1 bathroom">1 bagno</span></li>
+        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-size"></use></svg><span>55 m²</span></li>
+        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-wifi"></use></svg><span data-en="Free Wi-Fi">Wi-Fi gratuito</span></li>
+        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-snow"></use></svg><span data-en="Air conditioning">Aria condizionata</span></li>
+      </ul>
+    </div>
+    <section class="wrap house pad" id="casa">
+      <div class="duo">
+        <button data-picture="cucina22" type="button" class="tall"></button>
+        <button data-picture="cucina8" type="button" class="inset"></button>
+      </div>
+      <div class="description">
+        <p class="eyebrow"><span data-en="The apartment">L’appartamento</span></p>
+        <h2><span data-en="Around the">Intorno a un</span><br> <em><span data-en="round table.">tavolo rotondo.</span></em></h2>
+        <p><span data-en="Coffee, the balcony door open, a map spread across the table. A short hallway leads from the living area to two bedrooms, one in terracotta, the other in shades of honey.">La giornata comincia qui, tra un caffè e una finestra aperta sul balcone. Dal soggiorno, un piccolo corridoio porta alle due camere. Una ha i colori della terra, l’altra i toni del miele.</span></p>
+        <div class="amenities">
+          <details>
+            <summary><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-coffee"></use></svg><span data-en="Living area and kitchen">Soggiorno e cucina</span></summary>
+            <p><span data-en="The table seats four beside the balcony. The kitchen has a gas hob, fridge, microwave, dishwasher, coffee machine, kettle and tableware. There’s also a TV in the living area.">Il tavolo per quattro è accanto al balcone. La cucina ha fornelli a gas, frigorifero, microonde, lavastoviglie, macchina per il caffè, bollitore e stoviglie. In soggiorno trovi anche la TV.</span></p>
+          </details>
+          <details>
+            <summary><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-bed"></use></svg><span data-en="Sleeping arrangements">Le due camere</span></summary>
+            <p><span data-en="One bedroom has a small double bed, the other has two single beds. Both have heating and air conditioning. Travelling with a baby? Ask Andrea about a travel cot.">Una camera con letto matrimoniale alla francese e una con due letti singoli. Entrambe hanno riscaldamento e aria condizionata. Se viaggi con un bimbo, chiedi ad Andrea la disponibilità della culla da viaggio.</span></p>
+          </details>
+          <details>
+            <summary><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-shower"></use></svg><span data-en="Bathroom and linen">Bagno e biancheria</span></summary>
+            <p><span data-en="The bathroom has a window, shower and bidet. Towels, a hairdryer and toiletries are provided.">Il bagno ha una finestra, la doccia e il bidet. Troverai asciugamani, asciugacapelli e un kit di cortesia.</span></p>
+          </details>
+          <details>
+            <summary><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-key"></use></svg><span data-en="Access and amenities">Accesso e servizi</span></summary>
+            <p><span data-en="You’ll have the entire apartment to yourself. The building has a lift, and the apartment has free Wi-Fi, heating and air conditioning. Check your selected booking for arrival and departure times.">L’appartamento è interamente a tua disposizione e il palazzo ha l’ascensore. Wi-Fi gratuito, riscaldamento e aria condizionata in casa. Verifica gli orari di arrivo e partenza nell’offerta che scegli.</span></p>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section id="galleria" class="gallery-section pad" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <div class="gallery-head">
+          <div><p class="eyebrow"><span data-en="Photo gallery">Galleria fotografica</span></p>
+            <h2 id="gallery-title"><span data-en="Room by">Stanza per</span> <em><span data-en="room.">stanza.</span></em></h2>
+          </div>
+          <div class="filters js-only" role="group" aria-label="Filtra le fotografie" data-label="Filter photos">
+            <button type="button" data-filter="all" aria-pressed="true"><span data-en="All">Tutte</span></button>
+            <button type="button" data-filter="living" aria-pressed="false"><span data-en="Living area">Zona giorno</span></button>
+            <button type="button" data-filter="sleep" aria-pressed="false"><span data-en="Bedrooms">Camere</span></button>
+            <button type="button" data-filter="bath" aria-pressed="false"><span data-en="Bathroom">Bagno</span></button>
+          </div>
+        </div>
+        <div id="pictures"><button class="photo" type="button" data-room="living" data-photo="cucina5"><img width="1200" height="800" src="cucina5.webp" alt="La cucina verde salvia e il tavolo accanto al balcone" data-alt="Sage green kitchen and a dining table beside the balcony" loading="lazy" decoding="async"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-zoom"></use></svg></button>
+<button class="photo" type="button" data-room="sleep" data-photo="stanzadaletto3"><img width="1200" height="800" src="stanzadaletto3.webp" alt="Camera matrimoniale con parete color terracotta e lampade intrecciate" data-alt="Double bedroom with a terracotta wall and woven pendant lamps" loading="lazy" decoding="async"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-zoom"></use></svg></button>
+<button class="photo" type="button" data-room="sleep" data-photo="lettosingolo"><img width="1200" height="800" src="lettosingolo.webp" alt="I tessuti e il comodino della camera con letti singoli" data-alt="Fabrics and bedside table in the twin room" loading="lazy" decoding="async"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-zoom"></use></svg></button>
+<button class="photo" type="button" data-room="bath" data-photo="bagno"><img width="1200" height="800" src="bagno.webp" alt="Bagno con finestra e piano in legno" data-alt="Bathroom with a window and a wooden counter" loading="lazy" decoding="async"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-zoom"></use></svg></button>
+<button class="photo" type="button" data-room="sleep" data-photo="corridoio"><img width="1200" height="800" src="corridoio.webp" alt="Il corridoio da cui si accede alle due camere" data-alt="The hallway leading to both bedrooms" loading="lazy" decoding="async"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-zoom"></use></svg></button>
+<button class="photo" type="button" data-room="living" data-photo="cucina22"><img width="1000" height="1500" src="cucina22.webp" alt="Tavola apparecchiata e vasi di fiori sul balcone" data-alt="Table set for a meal and flowers on the balcony" loading="lazy" decoding="async"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-zoom"></use></svg></button>
+<button class="photo" type="button" data-room="living" data-photo="cucina18"><img width="1200" height="800" src="cucina18.webp" alt="La cucina e il tavolo rotondo visti dal soggiorno" data-alt="The kitchen and round table from the living area" loading="lazy" decoding="async"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-zoom"></use></svg></button>
+<button class="photo" type="button" data-room="sleep" data-photo="stanzadaletto"><img width="1200" height="800" src="stanzadaletto.webp" alt="Ingresso della camera matrimoniale con specchio e poltroncina" data-alt="The double bedroom doorway, mirror and chair" loading="lazy" decoding="async"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-zoom"></use></svg></button>
+<button class="photo" type="button" data-room="bath" data-photo="lavandinobagno"><img width="1200" height="800" src="lavandinobagno.webp" alt="Lavabo rotondo e specchio del bagno" data-alt="Round basin and bathroom mirror" loading="lazy" decoding="async"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-zoom"></use></svg></button>
+<button class="photo" type="button" data-room="living" data-photo="cucina2"><img width="1200" height="800" src="cucina2.webp" alt="Lavello, macchina per il caffè e piastrelle floreali" data-alt="Sink, coffee machine and floral tiles" loading="lazy" decoding="async"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-zoom"></use></svg></button>
+<button class="photo" type="button" data-room="sleep" data-photo="lettosingolo3"><img width="1200" height="800" src="lettosingolo3.webp" alt="Due persone che sfogliano un libro nella seconda camera" data-alt="Two people looking at a book in the second bedroom" loading="lazy" decoding="async"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-zoom"></use></svg></button>
+<button class="photo" type="button" data-room="living" data-photo="cucina7"><img width="1200" height="800" src="cucina7.webp" alt="Il soggiorno con tavolo da pranzo, TV e accesso al balcone" data-alt="Living room with dining table, TV and balcony access" loading="lazy" decoding="async"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-zoom"></use></svg></button>
+<button class="photo" type="button" data-room="sleep" data-photo="stanzadaletto2"><img width="1200" height="800" src="stanzadaletto2.webp" alt="Cuscini a motivi geometrici nella camera matrimoniale" data-alt="Patterned cushions in the double bedroom" loading="lazy" decoding="async"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-zoom"></use></svg></button>
+<button class="photo" type="button" data-room="living" data-photo="cucina1"><img width="1200" height="800" src="cucina1.webp" alt="La poltrona verde e il tavolo in soggiorno" data-alt="The green armchair and table in the living area" loading="lazy" decoding="async"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-zoom"></use></svg></button>
+<button class="photo" type="button" data-room="bath" data-photo="bagno3"><img width="1200" height="800" src="bagno3.webp" alt="Accessori per gli ospiti sul piano del bagno" data-alt="Guest toiletries on the bathroom counter" loading="lazy" decoding="async"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-zoom"></use></svg></button>
+<button class="photo" type="button" data-room="living" data-photo="cucina8"><img width="1200" height="800" src="cucina8.webp" alt="Bicchieri e taglieri sulla mensola della cucina" data-alt="Glasses and chopping boards on the kitchen shelf" loading="lazy" decoding="async"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-zoom"></use></svg></button>
+<button class="photo" type="button" data-room="living" data-photo="pianocottura"><img width="1200" height="800" src="pianocottura.webp" alt="Il piano cottura a gas e le piastrelle decorate" data-alt="Gas hob and patterned tiles" loading="lazy" decoding="async"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-zoom"></use></svg></button></div>
+        <div class="see-more js-only"><button class="btn bordered" id="load" type="button" aria-controls="pictures" aria-expanded="false"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-grid"></use></svg><span></span></button></div>
+        <p class="sr" id="count" aria-live="polite"></p>
+      </div>
+    </section>
+    <section id="quartiere" class="wrap pad area">
+      <div class="area-copy">
+        <p class="eyebrow"><span data-en="The neighbourhood">Il quartiere</span></p>
+        <h2><span data-en="A stroll through">Due passi a</span> <em>San Jacopino.</em></h2>
+        <p><span data-en="We’re on Viale Francesco Redi, just northwest of Florence’s historic centre. Begin the day with a walk to Piazza San Jacopino. For a longer stroll, follow the tree-lined paths of Parco delle Cascine along the Arno.">Siamo in viale Francesco Redi, appena a nord-ovest del centro storico di Firenze. Per cominciare la giornata a piedi, passa dalla piazza di San Jacopino. Se hai tempo per una passeggiata più lunga, scegli i viali alberati del Parco delle Cascine lungo l’Arno.</span></p>
+        <div class="travel"><span class="ticket">T2</span><div>
+          <h3><span data-en="By train or plane">In treno o in aereo</span></h3>
+          <p><span data-en="The T2 tram connects Florence Airport and Santa Maria Novella station. Redi and Belfiore are both on the route.">La tramvia T2 collega l’aeroporto di Peretola e la stazione di Santa Maria Novella. Lungo il percorso trovi le fermate Redi e Belfiore.</span></p>
+          <a class="text" href="https://www.gestramvia.it/aeroporto/" target="_blank" rel="noopener noreferrer"><span data-en="Florence tram information">Consulta la tramvia</span></a>
+        </div></div>
+        <a class="btn bordered" href="https://www.google.com/maps/search/?api=1&amp;query=Piazza+di+San+Jacopino+Firenze+Italia" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-map"></use></svg><span data-en="View the square on Maps">Apri la piazza su Maps</span></a>
+      </div>
+      <div class="area-photo"><button data-picture="cucina7" type="button"></button><span class="area-note"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pin"></use></svg><span>San Jacopino<br><i><span data-en="Florence, Italy">Firenze, Italia</span></i></span></span></div>
+    </section>
+    <section id="prenota" class="booking" aria-labelledby="book-title">
+      <div class="wrap book-layout">
+        <div class="book-copy">
+          <p class="eyebrow"><span data-en="Your stay">Il tuo soggiorno</span></p>
+          <h2 id="book-title"><span data-en="When will you visit">Quando vieni</span> <em><span data-en="Florence?">a Firenze?</span></em></h2>
+          <p><span data-en="Select your dates, then visit your preferred booking site for prices and availability. You’ll complete the booking there.">Scegli le date e apri il portale che preferisci per verificare prezzi e disponibilità. La prenotazione si conclude sul portale.</span></p>
+          <div id="contatti" class="direct">
+            <a href="tel:+393440612574" class="call"><span class="call-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-phone"></use></svg></span><span><small><span data-en="Call Andrea">Chiama Andrea</span></small><span>+39 344 061 2574</span></span></a>
+            <button type="button" class="copy js-only" aria-label="Copia numero di Andrea" data-label="Copy Andrea’s number" data-copy="+393440612574"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-copy"></use></svg></button>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="js-only">
+            <div class="book-top"><h3><span data-en="Your dates">Le tue date</span></h3><button id="reset" type="button" class="text"><span data-en="Clear">Azzera</span></button></div>
+            <div class="dates">
+              <label><span data-en="Check-in">Arrivo</span><input type="date" id="from" aria-describedby="hint"></label>
+              <label><span data-en="Check-out">Partenza</span><input type="date" id="to" aria-describedby="hint"></label>
+            </div>
+            <div class="guests">
+              <span><span data-en="Guests">Ospiti</span><small><span data-en="1 to 4 people">Da 1 a 4 persone</span></small></span>
+              <div><button id="less" type="button" aria-label="Riduci ospiti" data-label="Fewer guests"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-minus"></use></svg></button>
+                <output id="people" aria-label="Numero di ospiti" data-label="Number of guests">2</output>
+                <button id="more" type="button" aria-label="Aumenta ospiti" data-label="More guests"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-plus"></use></svg></button>
+              </div>
+            </div>
+            <p id="hint" role="status" aria-live="polite"></p>
+          </div>
+          <div class="portals">
+            <a class="btn" href="https://www.airbnb.it/rooms/1062899880245529907" id="airbnb" target="_blank" rel="noopener noreferrer">Airbnb</a>
+            <a class="btn" href="https://www.booking.com/hotel/it/appartamento-boho-chic.it.html" id="booking" target="_blank" rel="noopener noreferrer">Booking.com</a>
+          </div>
+          <small class="note"><span data-en="Confirm your dates and guest details on the booking site, especially if travelling with children.">Controlla date e ospiti sul portale, soprattutto se viaggi con bambini.</span></small>
+        </div>
+      </div>
+    </section>
+  </main>
   <footer>
-    © 2025 Appartamento Boho‑Chic • Firenze
+    <div class="wrap end">
+      <a href="#inizio" class="brand" aria-label="Boho Chic Firenze"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 58" class="sun" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round"><path d="M16.20 31.50L9.28 30.40M16.78 29.06L5.37 25.35M17.74 26.74L11.51 23.56M19.06 24.60L9.35 17.54M20.69 22.69L15.74 17.74M22.60 21.06L15.54 11.35M24.74 19.74L21.56 13.51M27.06 18.78L23.35 7.37M29.50 18.20L28.40 11.28M32.00 18.00L32.00 6.00M34.50 18.20L35.60 11.28M36.94 18.78L40.65 7.37M39.26 19.74L42.44 13.51M41.40 21.06L48.46 11.35M43.31 22.69L48.26 17.74M44.94 24.60L54.65 17.54M46.26 26.74L52.49 23.56M47.22 29.06L58.63 25.35M47.80 31.50L54.72 30.40M20 34a12 12 0 0 1 24 0M3 35h58M8 40h48M15 45h34M24 50h16"/></svg><span class="brand-name">Boho Chic <small>FIRENZE</small></span></a>
+      <div class="foot-data">© <span id="year">2026</span> Boho Chic Firenze<br><span class="cin">CIN IT048017C256NNOWOD</span></div>
+      <div class="useful">
+        <button class="text js-only" type="button" data-copy="https://devious810.github.io/boho-chic_florence/"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-share"></use></svg><span data-en="Copy link">Copia link</span></button>
+        <button class="text js-only" type="button" data-policy><span data-en="Privacy &amp; cookies">Privacy e cookie</span></button>
+        <button class="text js-only" type="button" data-options><span data-en="Manage cookies">Gestisci cookie</span></button>
+      </div>
+    </div>
   </footer>
+  <dialog id="lightbox" aria-label="Galleria a schermo intero" data-label="Full-screen gallery">
+    <div class="viewer">
+      <div class="viewer-head"><span>Boho Chic <i>Firenze</i></span>
+        <button type="button" class="dismiss" data-close aria-label="Chiudi galleria" data-label="Close gallery" autofocus><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg></button>
+      </div>
+      <div class="viewport">
+        <button id="prev" type="button" aria-label="Foto precedente" data-label="Previous photo"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-left"></use></svg></button>
+        <div id="canvas"></div>
+        <button id="forward" type="button" aria-label="Foto successiva" data-label="Next photo"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-right"></use></svg></button>
+      </div>
+      <div class="viewer-bottom">
+        <p aria-live="polite" aria-atomic="true"><span id="position"></span><span id="image-label"></span></p>
+        <div id="reel" role="group" aria-label="Miniature" data-label="Thumbnails"></div>
+      </div>
+    </div>
+  </dialog>
+  <aside class="notice" id="notice" aria-label="Cookie e preferenze" data-label="Cookies and preferences" hidden>
+    <div class="notice-inner">
+      <div class="notice-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-cookie"></use></svg></div>
+      <div class="notice-copy">
+        <strong><span data-en="Cookies and preferences">Cookie e preferenze</span></strong>
+        <p><span data-en="We remember your choice for 6 months. With your consent we also save your language and photo filter.">Ricordiamo la tua scelta per 6 mesi. Con il tuo consenso salviamo anche lingua e filtro delle foto.</span> <button data-policy type="button" class="text"><span data-en="Privacy notice">Informativa</span></button></p>
+      </div>
+      <div class="notice-actions">
+        <button class="text" type="button" data-options><span data-en="Manage">Gestisci</span></button>
+        <button class="btn bordered" type="button" data-decline><span data-en="Reject all">Rifiuta tutti</span></button>
+        <button class="btn bordered" type="button" data-allow><span data-en="Accept all">Accetta tutti</span></button>
+      </div>
+      <button type="button" class="dismiss" aria-label="Chiudi e usa solo i necessari" data-label="Close and use essentials only" data-decline><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg></button>
+    </div>
+  </aside>
+  <dialog class="sheet" id="options" aria-labelledby="prefs-title">
+    <div class="sheet-head"><h2 id="prefs-title"><span data-en="Manage cookies">Gestisci cookie</span></h2><button class="dismiss" type="button" data-close aria-label="Chiudi" data-label="Close" autofocus><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg></button></div>
+    <p><span data-en="Choose what this browser can remember. You can change your mind at the bottom of the page.">Scegli cosa può ricordare questo browser. Puoi cambiare idea in fondo alla pagina.</span></p>
+    <button class="text" data-policy type="button"><span data-en="Read the privacy notice">Leggi l’informativa</span></button>
+    <div class="choices">
+      <label><input type="checkbox" checked disabled><span><b><span data-en="Essential storage">Memoria necessaria</span></b><small><span data-en="Keeps your choices for six months.">Registra le tue scelte per sei mesi.</span></small></span></label>
+      <label><input type="checkbox" id="consent-language"><span><b><span data-en="Language">Lingua</span></b><small><span data-en="Return to the site in the language you selected.">Riapri il sito in italiano o in inglese, come preferisci.</span></small></span></label>
+      <label><input type="checkbox" id="consent-gallery"><span><b><span data-en="Gallery">Galleria</span></b><small><span data-en="Remember your most recent photo filter.">Ritrova il filtro delle foto che hai selezionato.</span></small></span></label>
+    </div>
+    <p id="closing"></p>
+    <div class="prefs-actions">
+      <button type="button" class="btn solid" id="save"><span data-en="Save choices">Salva le scelte</span></button>
+      <button type="button" class="btn bordered" data-decline><span data-en="Reject all">Rifiuta tutti</span></button>
+      <button type="button" class="btn bordered" data-allow><span data-en="Accept all">Accetta tutti</span></button>
+    </div>
+  </dialog>
+  <dialog class="sheet policy" id="policy" aria-labelledby="policy-title">
+    <div class="sheet-head"><h2 id="policy-title"><span data-en="Privacy &amp; cookies">Privacy e cookie</span></h2><button class="dismiss" type="button" data-close aria-label="Chiudi informativa" data-label="Close privacy notice" autofocus><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg></button></div>
+    <article>
+      <h3><span data-en="Who to contact">Chi contattare</span></h3>
+      <p><span data-en="For privacy enquiries regarding Boho Chic Firenze, contact Andrea at">Per le informazioni sul trattamento dei dati di Boho Chic Firenze puoi contattare il referente Andrea al</span> <a href="tel:+393440612574">+39 344 061 2574</a>.</p>
+      <h3><span data-en="Browsing and hosting">Navigazione e hosting</span></h3>
+      <p><span data-en="GitHub Pages hosts the public website. GitHub receives technical data and logs visitors’ IP addresses to serve and protect the site. Site security is a legitimate interest. GitHub describes data retention, recipients and international transfers in its">Il sito pubblico è ospitato su GitHub Pages. Per fornire e proteggere il servizio GitHub riceve dati tecnici e registra l’indirizzo IP dei visitatori. La sicurezza del sito è un interesse legittimo. GitHub descrive tempi di conservazione, destinatari e trasferimenti internazionali nella propria</span> <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer"><span data-en="privacy statement">informativa</span></a>.</p>
+      <h3><span data-en="Device storage">Memoria del dispositivo</span></h3>
+      <p><span data-en="This page uses no advertising cookies, analytics or tracking pixels. The site serves its own photos and fonts. The boho-firenze:preferenze entry in your browser’s local storage remembers your decision, the date and its expiry for six months. It is removed on the first visit after expiry. If storage is unavailable, your choice only applies to this page.">Questa pagina non usa cookie pubblicitari, strumenti di analisi o pixel di tracciamento. Foto e caratteri sono forniti direttamente dal sito. La voce boho-firenze:preferenze nella memoria locale del browser conserva la scelta, la data e la scadenza per sei mesi. Alla prima visita dopo la scadenza viene rimossa. In assenza di memoria la scelta vale solo per la pagina aperta.</span></p>
+      <p><span data-en="Only with your consent will this entry also store your chosen language or gallery filter. Withdraw consent at any time using “Manage cookies”. This removes the optional values without affecting the lawfulness of earlier use. You can use the entire site if you decline. To start over, clear site data in your browser.">Solo con il consenso, revocabile in qualsiasi momento da “Gestisci cookie”, questa voce include anche la lingua e/o il filtro della galleria. La revoca elimina i valori facoltativi selezionati e non cambia la liceità dell’uso precedente. Rifiutare non limita l’uso del sito. Per azzerare tutto puoi eliminare i dati del sito dal browser.</span></p>
+      <h3><span data-en="Your stay and external links">Soggiorno e collegamenti esterni</span></h3>
+      <p><span data-en="Your dates and guest count stay on this page. When you visit Airbnb or Booking.com, the link may pass those details for your requested search. Only the booking site can confirm availability and take bookings. External links open at your request and follow each service’s own privacy terms.">Date e numero di ospiti restano nella pagina. Quando apri Airbnb o Booking.com, il link può includere questi dati per la ricerca che hai richiesto. Solo sul portale puoi verificare la disponibilità e prenotare. I collegamenti esterni si aprono su tua iniziativa e sono soggetti alle rispettive informative.</span></p>
+      <p><a href="https://www.airbnb.it/help/article/2855" target="_blank" rel="noopener noreferrer">Airbnb</a> · <a href="https://www.booking.com/content/privacy.it.html" target="_blank" rel="noopener noreferrer">Booking.com</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Maps</a></p>
+      <h3><span data-en="Direct contact and your rights">Contatto diretto e diritti</span></h3>
+      <p><span data-en="If you call, your number and any information you provide are used to answer your enquiry and arrange a possible stay. The website does not record calls. Details needed before entering a contract are used for as long as necessary to handle your enquiry, subject to legal obligations.">Se telefoni, il numero e le informazioni che comunichi servono a rispondere alla tua richiesta e a organizzare l’eventuale soggiorno. Il sito non registra le chiamate. Per le richieste precontrattuali i dati servono per il tempo necessario alla gestione della richiesta, fatti salvi gli obblighi di legge.</span></p>
+      <p><span data-en="You can contact us to request access, correction, erasure, restriction or portability where applicable, or object to processing. You may lodge a complaint with the">Puoi chiedere accesso, rettifica, cancellazione, limitazione e portabilità, ove applicabili, oppure opporti al trattamento contattando il referente. Puoi presentare reclamo al</span> <a href="https://www.garanteprivacy.it/" target="_blank" rel="noopener noreferrer">Garante per la protezione dei dati personali</a>.</p>
+    </article>
+    <button data-options type="button" class="btn solid"><span data-en="Manage cookies">Gestisci cookie</span></button>
+  </dialog>
+
+  <noscript>
+    <div class="wrap">
+      <h2>Privacy e cookie</h2>
+      <p>Con JavaScript disattivato non salviamo preferenze sul dispositivo. Per contattare Andrea e visitare i portali di prenotazione puoi usare i collegamenti in fondo alla pagina.</p>
+      
+      <h3><span data-en="Who to contact">Chi contattare</span></h3>
+      <p><span data-en="For privacy enquiries regarding Boho Chic Firenze, contact Andrea at">Per le informazioni sul trattamento dei dati di Boho Chic Firenze puoi contattare il referente Andrea al</span> <a href="tel:+393440612574">+39 344 061 2574</a>.</p>
+      <h3><span data-en="Browsing and hosting">Navigazione e hosting</span></h3>
+      <p><span data-en="GitHub Pages hosts the public website. GitHub receives technical data and logs visitors’ IP addresses to serve and protect the site. Site security is a legitimate interest. GitHub describes data retention, recipients and international transfers in its">Il sito pubblico è ospitato su GitHub Pages. Per fornire e proteggere il servizio GitHub riceve dati tecnici e registra l’indirizzo IP dei visitatori. La sicurezza del sito è un interesse legittimo. GitHub descrive tempi di conservazione, destinatari e trasferimenti internazionali nella propria</span> <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer"><span data-en="privacy statement">informativa</span></a>.</p>
+      <h3><span data-en="Your stay and external links">Soggiorno e collegamenti esterni</span></h3>
+      <p><span data-en="Your dates and guest count stay on this page. When you visit Airbnb or Booking.com, the link may pass those details for your requested search. Only the booking site can confirm availability and take bookings. External links open at your request and follow each service’s own privacy terms.">Date e numero di ospiti restano nella pagina. Quando apri Airbnb o Booking.com, il link può includere questi dati per la ricerca che hai richiesto. Solo sul portale puoi verificare la disponibilità e prenotare. I collegamenti esterni si aprono su tua iniziativa e sono soggetti alle rispettive informative.</span></p>
+      <p><a href="https://www.airbnb.it/help/article/2855" target="_blank" rel="noopener noreferrer">Airbnb</a> · <a href="https://www.booking.com/content/privacy.it.html" target="_blank" rel="noopener noreferrer">Booking.com</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Maps</a></p>
+      <h3><span data-en="Direct contact and your rights">Contatto diretto e diritti</span></h3>
+      <p><span data-en="If you call, your number and any information you provide are used to answer your enquiry and arrange a possible stay. The website does not record calls. Details needed before entering a contract are used for as long as necessary to handle your enquiry, subject to legal obligations.">Se telefoni, il numero e le informazioni che comunichi servono a rispondere alla tua richiesta e a organizzare l’eventuale soggiorno. Il sito non registra le chiamate. Per le richieste precontrattuali i dati servono per il tempo necessario alla gestione della richiesta, fatti salvi gli obblighi di legge.</span></p>
+      <p><span data-en="You can contact us to request access, correction, erasure, restriction or portability where applicable, or object to processing. You may lodge a complaint with the">Puoi chiedere accesso, rettifica, cancellazione, limitazione e portabilità, ove applicabili, oppure opporti al trattamento contattando il referente. Puoi presentare reclamo al</span> <a href="https://www.garanteprivacy.it/" target="_blank" rel="noopener noreferrer">Garante per la protezione dei dati personali</a>.</p>
+    
+    </div>
+  </noscript>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script defer src="sito.js"></script>
+  
 </body>
 </html>
